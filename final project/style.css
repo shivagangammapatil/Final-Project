@@ -1,0 +1,55 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background:linear-gradient(45deg,#ff7675,#74b9ff,#55EFC4);
+    background-size: 600% 600%;
+    animation: bgAnimation 8s infinite alternate;
+}
+
+@keyframes bgAnimation{
+    0%{background-position: 0% 50%;}
+    100%{background-position: 100% 50%;}
+}
+.calculator{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(234, 224, 224, 0.2);
+}
+#result{
+    width: 210px;
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 22px;
+    text-align: right;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgb(10, 9, 8);
+    transition: background-color 0.2s;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,50px);
+    gap: 5px;
+}
+button{
+    height: 50px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(73, 59, 87);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s,transform 0.1s;
+}
+button:hover{
+    opacity: 0.8;
+}
+button :active{
+    transform: scale(0.9);
+}
+.flash {
+    background-color: yellow !important;
+}
